@@ -1,0 +1,34 @@
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.card-modern{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.card-header-modern{
+    padding:25px;
+    text-align:center;
+    color:white;
+}
+
+.form-control,
+.form-select{
+    border-radius:12px;
+    padding:12px;
+}
+
+.btn-modern{
+    border-radius:12px;
+    padding:10px 25px;
+}
+
+.title-icon{
+    font-size:30px;
+    margin-bottom:10px;
+}
